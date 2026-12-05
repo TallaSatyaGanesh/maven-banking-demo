@@ -15,15 +15,16 @@ A Java Maven project implementing a `BankAccount` domain model with JUnit 5 unit
 ## Project Structure
 ```text
 maven-banking-demo/
-ÃÄÄ pom.xml
-ÃÄÄ README.md
-ÃÄÄ .gitignore
+ÃÄÄ pom.xml                                              # Project Object Model (dependencies, Java version, plugins)
+ÃÄÄ README.md                                            # Project documentation & CLI command reference
+ÃÄÄ .gitignore                                           # Excludes build outputs (target/, *.jar, *.class) from Git
+ÃÄÄ .mvn/                                                # Optional project-level JVM & Maven CLI config files
 ÀÄÄ src/
-    ÃÄÄ main/java/com/ganesh/app/
-    ³   ÃÄÄ App.java
-    ³   ÀÄÄ BankAccount.java
-    ÀÄÄ test/java/com/ganesh/app/
-        ÀÄÄ BankAccountTest.java
+    ÃÄÄ main/java/com/ganesh/app/                        # Production application code
+    ³   ÃÄÄ BankAccount.java                             # Core banking domain logic & validation rules
+    ³   ÀÄÄ App.java                                     # Main entry point demonstrating transactions
+    ÀÄÄ test/java/com/ganesh/app/                        # Automated unit test suite
+        ÀÄÄ BankAccountTest.java                         # 5 JUnit 5 test cases verifying BankAccount
 ```
 
 ## Maven Commands Demonstrated
